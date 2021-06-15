@@ -1,3 +1,4 @@
 # Overall Architecture of PolyBot Web Service
 
-Placeholder
+The PolyBot web service is built as a two separate services, a web interface and a planner.
+The planner is 
