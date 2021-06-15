@@ -14,7 +14,8 @@ The "Web Service" is a FastAPI server that provides a REST interface.
 Key endpoints include:
 
 - `/ingest`: Send a completed data record to be stored and used to inform new experiments.
-  Stores the data to disk in a JSON format, and sends events to a Redis queue.
+
+Events from the web service are sent to the planner via Redis Queues.
 
 **TODO**: Provide a Token-based security wrapper interfaces.
 
